@@ -1,0 +1,8 @@
+base_url: "https://practice.expandtesting.com/notes/app"
+browser: "chrome"
+headless: true
+email: "kritijain@gmail.com"
+password: "kriti@1234"
+invalid_login:
+  email: "kritijain@gmail.com"
+  password: "123456728"

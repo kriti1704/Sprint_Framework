@@ -1,0 +1,13 @@
+timestamp,test_name,metric_type,target,duration_seconds,status,details
+2026-06-14T08:55:35.286611+00:00,test_create_note,api_create_note,/notes,1.7725,ok,status_code=200
+2026-06-14T08:58:07.469073+00:00,test_create_note,ui_navigation,initial_page,0.0000,ok,"dom_content_loaded=0ms, dom_interactive=0ms"
+2026-06-14T09:00:29.519161+00:00,test_valid_login,ui_navigation,initial_page,13.4149,slow,"dom_content_loaded=4109.400000000023ms, dom_interactive=4041.5ms"
+2026-06-14T09:02:42.279602+00:00,test_create_note,api_create_note,/notes,1.6639,ok,status_code=200
+2026-06-14T09:04:21.519305+00:00,test_create_note,ui_navigation,initial_page,0.0000,ok,"dom_content_loaded=0ms, dom_interactive=0ms"
+2026-06-14T09:05:36.595011+00:00,test_valid_login,ui_navigation,initial_page,12.6508,slow,"dom_content_loaded=2857ms, dom_interactive=2824.5ms"
+2026-06-14T09:09:06.763712+00:00,test_create_note,api_create_note,/notes,1.2923,ok,status_code=405
+2026-06-14T09:10:28.480027+00:00,test_create_note,ui_navigation,initial_page,12.4375,slow,"dom_content_loaded=3269.2999999998137ms, dom_interactive=2690.5ms"
+2026-06-14T09:11:54.609158+00:00,test_valid_login,ui_navigation,initial_page,0.0000,ok,"dom_content_loaded=0ms, dom_interactive=0ms"
+2026-06-14T09:27:14.067057+00:00,test_create_note,api_create_note,/notes,1.4608,ok,status_code=200
+2026-06-14T09:27:34.293864+00:00,test_create_note,ui_navigation,initial_page,0.0000,ok,"dom_content_loaded=0ms, dom_interactive=0ms"
+2026-06-14T09:28:06.963735+00:00,test_valid_login,ui_navigation,initial_page,13.1159,slow,"dom_content_loaded=4179.799999999814ms, dom_interactive=3583.6999999997206ms"

@@ -1,0 +1,82 @@
+2026-06-14 14:25:48,870 - test_api_edit_note - INFO - Starting API edit note test
+2026-06-14 14:26:41,324 - test_scenario1 - INFO - Starting UI to API validation test
+2026-06-14 14:27:03,043 - test_scenario1 - INFO - Note created via UI
+2026-06-14 14:27:10,132 - test_scenario1 - INFO - UI validations passed
+2026-06-14 14:27:13,273 - test_scenario1 - INFO - Created note found in API response
+2026-06-14 14:27:13,274 - test_scenario1 - INFO - Validating note found in API response
+2026-06-14 14:27:31,345 - test_scenario2 - INFO - Starting API delete reflection in UI test
+2026-06-14 14:27:39,494 - test_scenario2 - INFO - Note created via UI
+2026-06-14 14:27:46,396 - test_scenario2 - INFO - Validating note removed from API
+2026-06-14 14:27:48,795 - test_scenario2 - INFO - Validating note removed from UI
+2026-06-14 14:28:07,470 - test_ui_ceate_note - INFO - Starting create note test
+2026-06-14 14:28:19,683 - test_ui_ceate_note - INFO - Note created successfully
+2026-06-14 14:28:48,123 - test_ui_ceate_note - INFO - Starting empty note validation test
+2026-06-14 14:28:54,977 - test_ui_ceate_note - INFO - Screenshot saved: screenshots\create_note_invalid_20260614_142854.png
+2026-06-14 14:28:54,977 - test_ui_ceate_note - INFO - Validation message verified successfully
+2026-06-14 14:29:00,078 - test_ui_delete_note - INFO - Starting UI delete note test
+2026-06-14 14:29:22,836 - test_ui_delete_note - INFO - Created UI note for delete validation: Delete UI 1781427540
+2026-06-14 14:29:36,884 - test_ui_edit_note - INFO - Starting UI edit note test
+2026-06-14 14:30:00,920 - test_ui_edit_note - INFO - Created original note for edit test: Original 1781427576
+2026-06-14 14:30:29,521 - test_ui_login - INFO - Starting valid login test
+2026-06-14 14:30:33,131 - test_ui_login - INFO - Login attempted with valid credentials
+2026-06-14 14:30:53,101 - test_ui_login - INFO - Starting invalid login test
+2026-06-14 14:30:56,490 - test_ui_login - INFO - Login attempted with invalid credentials
+2026-06-14 14:30:56,570 - test_ui_login - INFO - Screenshot saved: screenshots\invalid_login_20260614_143056.png
+2026-06-14 14:30:56,609 - test_ui_login - INFO - Invalid login validation successful
+2026-06-14 14:32:46,878 - test_api_edit_note - INFO - Starting API edit note test
+2026-06-14 14:33:10,869 - test_scenario2 - INFO - Starting API delete reflection in UI test
+2026-06-14 14:33:22,567 - test_scenario1 - INFO - Starting UI to API validation test
+2026-06-14 14:34:19,283 - test_ui_ceate_note - INFO - Starting empty note validation test
+2026-06-14 14:34:21,522 - test_ui_ceate_note - INFO - Starting create note test
+2026-06-14 14:34:27,979 - test_ui_ceate_note - INFO - Screenshot saved: screenshots\create_note_invalid_20260614_143427.png
+2026-06-14 14:34:27,979 - test_ui_ceate_note - INFO - Validation message verified successfully
+2026-06-14 14:34:33,453 - test_ui_delete_note - INFO - Starting UI delete note test
+2026-06-14 14:35:17,506 - test_ui_edit_note - INFO - Starting UI edit note test
+2026-06-14 14:35:36,596 - test_ui_login - INFO - Starting valid login test
+2026-06-14 14:35:39,359 - test_ui_login - INFO - Login attempted with valid credentials
+2026-06-14 14:36:10,678 - test_ui_login - INFO - Starting invalid login test
+2026-06-14 14:36:13,660 - test_ui_login - INFO - Login attempted with invalid credentials
+2026-06-14 14:36:13,729 - test_ui_login - INFO - Screenshot saved: screenshots\invalid_login_20260614_143613.png
+2026-06-14 14:36:13,736 - test_ui_login - INFO - Invalid login validation successful
+2026-06-14 14:39:12,049 - test_api_edit_note - INFO - Starting API edit note test
+2026-06-14 14:39:33,137 - test_scenario2 - INFO - Starting API delete reflection in UI test
+2026-06-14 14:39:33,608 - test_scenario1 - INFO - Starting UI to API validation test
+2026-06-14 14:40:27,943 - test_ui_ceate_note - INFO - Starting empty note validation test
+2026-06-14 14:40:28,482 - test_ui_ceate_note - INFO - Starting create note test
+2026-06-14 14:40:35,600 - test_ui_ceate_note - INFO - Screenshot saved: screenshots\create_note_invalid_20260614_144035.png
+2026-06-14 14:40:35,600 - test_ui_ceate_note - INFO - Validation message verified successfully
+2026-06-14 14:40:41,631 - test_ui_delete_note - INFO - Starting UI delete note test
+2026-06-14 14:41:24,338 - test_ui_edit_note - INFO - Starting UI edit note test
+2026-06-14 14:41:54,611 - test_ui_login - INFO - Starting valid login test
+2026-06-14 14:41:57,542 - test_ui_login - INFO - Login attempted with valid credentials
+2026-06-14 14:42:16,199 - test_ui_login - INFO - Starting invalid login test
+2026-06-14 14:42:21,899 - test_ui_login - INFO - Login attempted with invalid credentials
+2026-06-14 14:42:21,981 - test_ui_login - INFO - Screenshot saved: screenshots\invalid_login_20260614_144221.png
+2026-06-14 14:42:21,992 - test_ui_login - INFO - Invalid login validation successful
+2026-06-14 14:44:13,244 - test_api_edit_note - INFO - Starting API edit note test
+2026-06-14 14:48:10,920 - test_api_edit_note - INFO - Starting API edit note test
+2026-06-14 14:57:12,296 - test_api_edit_note - INFO - Starting API edit note test
+2026-06-14 14:57:31,700 - test_scenario1 - INFO - Starting UI to API validation test
+2026-06-14 14:57:34,296 - test_ui_ceate_note - INFO - Starting create note test
+2026-06-14 14:57:39,758 - test_scenario1 - INFO - Note created via UI
+2026-06-14 14:57:39,923 - test_scenario1 - INFO - UI validations passed
+2026-06-14 14:57:42,445 - test_scenario2 - INFO - Starting API delete reflection in UI test
+2026-06-14 14:57:43,260 - test_scenario1 - INFO - Created note found in API response
+2026-06-14 14:57:43,260 - test_scenario1 - INFO - Validating note found in API response
+2026-06-14 14:57:46,517 - test_ui_ceate_note - INFO - Note created successfully
+2026-06-14 14:57:50,455 - test_ui_ceate_note - INFO - Starting empty note validation test
+2026-06-14 14:57:54,180 - test_scenario2 - INFO - Note created via UI
+2026-06-14 14:57:57,524 - test_ui_ceate_note - INFO - Screenshot saved: screenshots\create_note_invalid_20260614_145757.png
+2026-06-14 14:57:57,524 - test_ui_ceate_note - INFO - Validation message verified successfully
+2026-06-14 14:57:58,908 - test_scenario2 - INFO - Validating note removed from API
+2026-06-14 14:57:59,828 - test_ui_delete_note - INFO - Starting UI delete note test
+2026-06-14 14:58:00,642 - test_scenario2 - INFO - Validating note removed from UI
+2026-06-14 14:58:06,967 - test_ui_login - INFO - Starting valid login test
+2026-06-14 14:58:08,916 - test_ui_delete_note - INFO - Created UI note for delete validation: Delete UI 1781429279
+2026-06-14 14:58:10,639 - test_ui_login - INFO - Login attempted with valid credentials
+2026-06-14 14:58:14,524 - test_ui_login - INFO - Starting invalid login test
+2026-06-14 14:58:16,879 - test_ui_edit_note - INFO - Starting UI edit note test
+2026-06-14 14:58:17,486 - test_ui_login - INFO - Login attempted with invalid credentials
+2026-06-14 14:58:17,569 - test_ui_login - INFO - Screenshot saved: screenshots\invalid_login_20260614_145817.png
+2026-06-14 14:58:17,598 - test_ui_login - INFO - Invalid login validation successful
+2026-06-14 14:58:24,768 - test_ui_edit_note - INFO - Created original note for edit test: Original 1781429296
